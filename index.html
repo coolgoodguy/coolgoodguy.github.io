@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>멋진 남자가 되는 법 — COOL GOOD GUY</title>
+<meta name="description" content="르네상스 대리석 조각상 × 기가차드 × 로니 콜먼. 흑백 미술관 도록처럼 시작되는 『멋진 남자가 되는 법』 — 1,990원 풀세트.">
+<meta name="theme-color" content="#050505">
+<meta property="og:type" content="website">
+<meta property="og:title" content="멋진 남자가 되는 법 — DE PULCHRO VIRO">
+<meta property="og:description" content="대리석 안에는 천사가 갇혀 있다. 그리고 오늘, 그 돌덩이는 당신이다. 『멋진 남자가 되는 법』 1,990원 풀세트.">
+<meta property="og:image" content="https://coolgoodguy.github.io/assets/img/og.jpg">
+<meta property="og:url" content="https://coolgoodguy.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<!-- 로딩 게이트: 대리석 먼지 오프닝(.hero-star)이 웹폰트+hero 준비까지 화면을 지킨다. 외부 CSS보다 먼저 실행돼야 렌더 블로킹이 없다. -->
+<script>
+(function () {
+  var h = document.documentElement;
+  h.classList.add('js', 'is-gate');
+  window.__gateOpened = false;
+  window.__hadGesture = false;
+  var gs = ['pointerdown', 'touchstart', 'keydown', 'click'];
+  for (var i = 0; i < gs.length; i++) window.addEventListener(gs[i], function () { window.__hadGesture = true; }, { capture: true, passive: true });
+  /* 안전 상한: 아무리 느려도 3초 안에는 연다 */
+  window.__gateFailsafe = setTimeout(function () {
+    if (window.__gateOpened) return;
+    window.__gateOpened = true;
+    window.__gateWhy = 'failsafe';
+    document.documentElement.classList.remove('is-gate');
+    document.documentElement.classList.add('ready');
+  }, Math.max(0, 3000 - (window.performance && performance.now ? performance.now() : 0)));
+})();
+</script>
+<style>
+  html{background:#050505}
+  html.is-gate,html.is-gate body{overflow:hidden}
+  /* 게이트 동안 본문(첫 화면 아래 컷·대사·엔딩)은 완전히 가린다 */
+  html.is-gate #story > :not(#opening){visibility:hidden}
+  html.is-gate .scroll-arrow{visibility:hidden}
+</style>
+<link rel="preload" href="assets/fonts/coolserif-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/coolsans-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/cinzel-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/img/p01_hero.webp" as="image" fetchpriority="high">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ===================== SVG SYMBOL LIBRARY ===================== -->
+<svg class="svg-defs" width="0" height="0" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="silverGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6f6d68"/>
+      <stop offset="30%" stop-color="#cfccc4"/>
+      <stop offset="52%" stop-color="#ffffff"/>
+      <stop offset="74%" stop-color="#b9b6ae"/>
+      <stop offset="100%" stop-color="#e9e6df"/>
+    </linearGradient>
+    <symbol id="spark" viewBox="0 0 24 24">
+      <path d="M12 1.2 C13.5 8.4 15.6 10.5 22.8 12 C15.6 13.5 13.5 15.6 12 22.8 C10.5 15.6 8.4 13.5 1.2 12 C8.4 10.5 10.5 8.4 12 1.2 Z" fill="currentColor"/>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- ===================== FIXED ATMOSPHERE LAYERS ===================== -->
+<canvas id="cosmos" aria-hidden="true"></canvas>
+<div class="mood" aria-hidden="true">
+  <i data-m="void"></i><i data-m="silver"></i><i data-m="mist"></i><i data-m="stone"></i>
+  <i data-m="beam"></i><i data-m="shade"></i><i data-m="frost"></i><i data-m="white"></i>
+</div>
+<div class="vignette" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="topbar">
+  <a class="info-link" href="https://ilovechiika.github.io/" target="_blank" rel="noopener noreferrer" aria-label="info">
+    <span aria-hidden="true">i</span>
+  </a>
+  <button id="bgmToggle" class="bgm-toggle" type="button" aria-pressed="false" aria-label="배경음악 켜기/끄기">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M9 18.5V6.2l10-2.2v12.3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="6.6" cy="18.6" rx="2.8" ry="2.2" fill="currentColor"/>
+      <ellipse cx="16.6" cy="16.4" rx="2.8" ry="2.2" fill="currentColor"/>
+    </svg>
+  </button>
+</header>
+
+<main id="story">
+
+<!-- ===================== OPENING ===================== -->
+<section id="opening" class="opening" data-zone="opening">
+  <div class="hero-stage" aria-hidden="true">
+    <div class="hero-art-wrap">
+      <img class="hero-art-fallback" width="864" height="1152" src="assets/img/p01_hero.webp" alt="" fetchpriority="high" draggable="false">
+    </div>
+    <div class="hero-star"></div>
+    <div class="hero-mist m1"></div>
+    <div class="hero-mist m2"></div>
+    <div class="hero-veil"></div>
+  </div>
+  <div class="hero-content">
+    <p class="hero-eyebrow">COOL GOOD GUY · 展</p>
+    <h1 class="hero-title" id="mainTitle"><span>멋진 남자가<br>되는 법</span></h1>
+    <p class="hero-latin">DE PULCHRO VIRO</p>
+  </div>
+</section>
+<div class="scroll-arrow" id="scrollArrow" aria-hidden="true">
+  <span>밀어서 입장</span>
+  <svg viewBox="0 0 24 44"><path d="M12 2v36m0 0l-7.5-7.5M12 38l7.5-7.5"/></svg>
+</div>
+
+<!-- ===================== CH I — 죄수 ===================== -->
+<section class="chapter" id="ch1" data-zone="marmor">
+  <figure class="cut cut--col cut--ch1">
+    <div class="art-hold">
+      <img class="art-fallback" src="assets/img/c01_prisoner.webp" width="864" height="1152" alt="거대한 대리석 원석에 반쯤 박힌 채 빛을 받는 남자 조각상" loading="lazy" draggable="false">
+    </div>
+    <span class="plate-no">TABULA I</span>
+    <div class="fx-mist mist-low" aria-hidden="true"></div>
+    <figcaption class="narration n-bottom n-ch1">
+      <p class="line line--l reveal">1504년, 피렌체.</p>
+      <p class="line line--l reveal">스물아홉의 미켈란젤로는, 아무도 믿지 않는<br>5미터의 돌덩이 앞에 섰다.</p>
+      <p class="line line-em line--r reveal">“대리석 안에는 천사가 갇혀 있다.”</p>
+      <p class="line line--c reveal">그리고 오늘, 그 돌덩이는 — <em class="nw">당신이다.</em></p>
+    </figcaption>
+  </figure>
+</section>
+
+<!-- ===================== CH II — 가도의 회랑 ===================== -->
+<section class="chapter" id="ch2" data-zone="hall">
+  <figure class="cut cut--wide cut--ch2">
+    <div class="art-hold">
+      <img class="art-fallback" src="assets/img/c02_hall.webp" width="1344" height="756" alt="어두운 박물관 회랑을 따라 끝없이 늘어선 대리석 남자 조각상들" loading="lazy" draggable="false">
+    </div>
+    <span class="plate-no">TABULA II</span>
+    <div class="fx-beam dawn-breath" aria-hidden="true"></div>
+    <figcaption class="narration n-bottom n-ch2">
+      <p class="line line--l reveal">복도 끝까지, 조각상이 늘어서 있다.</p>
+      <p class="line line--c reveal">모든 조각상은 원래 — 먼지였다.</p>
+      <p class="line line-em line--r reveal">한 줄로 선 그들 사이에서,<br>당신은 어느 자리에 서고 싶은가.</p>
+    </figcaption>
+  </figure>
+</section>
+
+<!-- ===================== CH III — 아담의 손끝 ===================== -->
+<section class="chapter" id="ch3" data-zone="creation">
+  <figure class="cut cut--wide cut--ch3">
+    <div class="art-hold">
+      <img class="art-fallback" data-src="assets/img/c03_creation.webp" width="1344" height="756" alt="신의 거대한 대리석 손끝과 누운 남자 조각상의 손끝 사이에 작은 덤벨이 떠 있는 장면" loading="lazy" draggable="false">
+    </div>
+    <span class="plate-no">TABULA III</span>
+    <div class="fx-glow candle-flicker" aria-hidden="true"></div>
+    <figcaption class="narration n-bottom n-ch3">
+      <p class="line line--l reveal">신의 손끝과 사람의 손끝 사이에는,<br>1센티미터의 틈이 있다.</p>
+      <p class="line line--c reveal">그 틈의 이름은 <em class="nw">선택</em>이다.</p>
+      <p class="line line-em line--r reveal">그리고 지금 — 그 틈에는,<br>덤벨 하나가 놓여 있다.</p>
+    </figcaption>
+  </figure>
+</section>
+
+<!-- ===================== CH IV — 턱선 ===================== -->
+<section class="chapter" id="ch4" data-zone="jaw">
+  <figure class="cut cut--col cut--ch4">
+    <div class="art-hold">
+      <img class="art-fallback" data-src="assets/img/c04_face.webp" width="864" height="1152" alt="강렬한 옆빛을 받은 대리석 남자 조각상의 얼굴과 각진 턱선 클로즈업" loading="lazy" draggable="false">
+    </div>
+    <span class="plate-no">TABULA IV</span>
+    <figcaption class="narration n-bottom n-ch4">
+      <p class="line line--l reveal">턱선은 각도가 아니라, <em class="nw">태도</em>다.</p>
+      <p class="line line--c reveal">입을 다문 사람은 대개,<br>할 말이 많은 사람이다.</p>
+      <p class="line line-em line--r reveal">기가차드도, 미켈란젤로도 —<br>같은 이야기를 했다.</p>
+    </figcaption>
+  </figure>
+</section>
+
+<!-- ===================== CH V — 무게 ===================== -->
+<section class="chapter" id="ch5" data-zone="weight">
+  <figure class="cut cut--col cut--ch5">
+    <div class="art-hold">
+      <img class="art-fallback" data-src="assets/img/c05_deadlift.webp" width="864" height="1152" alt="거대한 돌 바벨을 양손으로 들어 올리며 온몸에 힘을 주는 대리석 거인 조각상" loading="lazy" draggable="false">
+    </div>
+    <span class="plate-no">TABULA V</span>
+    <div class="fx-mist mist-dust" aria-hidden="true"></div>
+    <figcaption class="narration n-bottom n-ch5">
+      <p class="line line--l reveal">Everybody wanna be a bodybuilder.</p>
+      <p class="line line--l reveal">but don't nobody wanna lift no heavy-ass weights.</p>
+      <p class="line line--c reveal">로니 콜먼. 미스터 올림피아 8연패.</p>
+      <p class="line line--r reveal">그가 360킬로그램 앞에서 내뱉은 말은, 한 마디였다.</p>
+      <p class="line line-em line--c reveal big">— Light weight, baby!</p>
+    </figcaption>
+  </figure>
+</section>
+
+<!-- ===================== CH VI — 거상 ===================== -->
+<section class="chapter" id="ch6" data-zone="colossus">
+  <figure class="cut cut--col cut--ch6">
+    <div class="art-hold">
+      <img class="art-fallback" data-src="assets/img/c06_colossus.webp" width="864" height="1152" alt="두 팔을 들어 근육을 과시하는 거대한 대리석 거상 — 머리 위 스포트라이트" loading="lazy" draggable="false">
+    </div>
+    <span class="plate-no">TABULA VI</span>
+    <div class="fx-glow eclipse-pulse" aria-hidden="true"></div>
+    <figcaption class="narration n-bottom n-ch6">
+      <p class="line line--c reveal">그는 화난 것이 아니다.</p>
+      <p class="line line--l reveal">그냥, 이 무게가 가볍다고 말하는 것이다.</p>
+      <p class="line line-em line--r reveal">1998년부터 2005년까지 —<br>그는 여덟 번, 세상을 들어 올렸다.</p>
+    </figcaption>
+  </figure>
+</section>
+
+<!-- ===================== CH VII — 한 손으로 ===================== -->
+<section class="chapter" id="ch7" data-zone="overhead">
+  <figure class="cut cut--col cut--ch7">
+    <div class="art-hold">
+      <img class="art-fallback" data-src="assets/img/c07_overhead.webp" width="864" height="1152" alt="한 손으로 거대한 돌 바벨을 머리 위로 번쩍 들어 올린 대리석 거인 조각상" loading="lazy" draggable="false">
+    </div>
+    <span class="plate-no">TABULA VII</span>
+    <figcaption class="narration n-bottom n-ch7">
+      <p class="line line--l reveal">한 손으로 드는 자는, 가장 가볍다.</p>
+      <p class="line line--c reveal">오늘 가장 무거운 것 하나를,<br>이름 붙여 들어라.</p>
+      <p class="line line-em line--r reveal">“Light weight, baby.”</p>
+    </figcaption>
+  </figure>
+</section>
+
+<!-- ===================== CH VIII — 생각하는 자 ===================== -->
+<section class="chapter" id="ch8" data-zone="thinker">
+  <figure class="cut cut--col cut--ch8">
+    <div class="art-hold">
+      <img class="art-fallback" data-src="assets/img/c08_thinker.webp" width="864" height="1152" alt="턱을 괴고 돌 위에 앉아 끌을 쥔 대리석 사색가 조각상" loading="lazy" draggable="false">
+    </div>
+    <span class="plate-no">TABULA VIII</span>
+    <figcaption class="narration n-bottom n-ch8">
+      <p class="line line--l reveal">생각하는 자는, 앉아 있지 않는다.</p>
+      <p class="line line--c reveal">턱을 괴고 있는 그 손으로,<br>바벨을 들어라.</p>
+      <p class="line line-em line--r reveal">고민은 대리석이 아니다.<br>깎지 않으면, 영원히 그대로다.</p>
+    </figcaption>
+  </figure>
+</section>
+
+<!-- ===================== CH IX — 코트 ===================== -->
+<section class="chapter" id="ch9" data-zone="stride">
+  <figure class="cut cut--col cut--ch9">
+    <div class="art-hold">
+      <img class="art-fallback" data-src="assets/img/c09_stride.webp" width="864" height="1152" alt="칼라를 세운 긴 대리석 코트를 입고 앞으로 성큼 걸어 나오는 남자 조각상" loading="lazy" draggable="false">
+    </div>
+    <span class="plate-no">TABULA IX</span>
+    <figcaption class="narration n-bottom n-ch9">
+      <p class="line line--l reveal">코트깃을 세우고, 오늘의 길을 걸어라.</p>
+      <p class="line line-em line--r reveal">Aut viam inveniam aut faciam —<br>길이 없으면, 내가 만든다.</p>
+    </figcaption>
+  </figure>
+</section>
+
+<!-- ===================== CH X — 아틀라스 ===================== -->
+<section class="chapter" id="ch10" data-zone="atlas">
+  <figure class="cut cut--col cut--ch10">
+    <div class="art-hold">
+      <img class="art-fallback" data-src="assets/img/c10_atlas.webp" width="864" height="1152" alt="거대한 돌 구체를 어깨와 양손으로 떠받치고 무릎을 꿇은 대리석 거인 아틀라스" loading="lazy" draggable="false">
+    </div>
+    <span class="plate-no">TABULA X</span>
+    <div class="fx-beam window-breath" aria-hidden="true"></div>
+    <figcaption class="narration n-bottom n-ch10">
+      <p class="line line--l reveal">아틀라스는 하늘을 혼자 들었다.</p>
+      <p class="line line--c reveal">그러나 그를 대리석으로 깎은 것은,<br>수많은 손이었다.</p>
+      <p class="line line-em line--r reveal">거인은 혼자 서지 않는다.</p>
+    </figcaption>
+  </figure>
+</section>
+
+<!-- ===================== CH XI — 끌 ===================== -->
+<section class="chapter" id="ch11" data-zone="chisel">
+  <figure class="cut cut--col cut--ch11">
+    <div class="art-hold">
+      <img class="art-fallback" data-src="assets/img/c11_chisel.webp" width="864" height="1152" alt="대리석에 끌을 대고 망치를 쥔 거대한 손, 튀는 돌가루" loading="lazy" draggable="false">
+    </div>
+    <span class="plate-no">TABULA XI</span>
+    <div class="fx-mist mist-dust" aria-hidden="true"></div>
+    <figcaption class="narration n-bottom n-ch11">
+      <p class="line line--l reveal">오늘의 끌 한 번이,<br>십 년의 턱선을 만든다.</p>
+      <p class="line line--c reveal">다비드는 한 번에 나오지 않았다.<br>세 년이 걸렸다.</p>
+    </figcaption>
+  </figure>
+</section>
+
+<!-- ===================== SILENCE ===================== -->
+<section class="silence" id="silence" data-zone="silence">
+  <p class="silence-line" id="silenceLine">그리고, 어느 날 —</p>
+</section>
+
+<!-- ===================== REVEAL — 『멋진 남자가 되는 법』 ===================== -->
+<section class="reveal-stage" id="revealStage" data-zone="reveal">
+  <div class="reveal-aura" aria-hidden="true"></div>
+  <div class="reveal-inner">
+    <p class="reveal-eyebrow">EXHIBIT · 1,990원</p>
+    <h2 class="reveal-line" id="revealLine">당신이 거울 앞에서<br>찾던 답은,<br><em class="nw">『멋진 남자가 되는 법』</em></h2>
+    <p class="line line-cta reveal">31쪽의 흑백 전자책 — 그리고, 그 책을 엮은 남자의 사진.</p>
+
+    <div class="product">
+      <div class="product-book">
+        <img data-src="assets/img/book_cover.webp" width="794" height="1123" alt="『멋진 남자가 되는 법』 전자책 표지 — 흑백 대리석 조각상 얼굴과 제목" loading="lazy" draggable="false">
+        <span class="product-tag">메인 전자책 · A4 31쪽</span>
+      </div>
+      <div class="product-photo">
+        <img data-src="assets/img/wall_photo.webp" width="864" height="1152" alt="멋진 남자 사진 — 김준규 본인 소장판 흑백" loading="lazy" draggable="false">
+        <span class="product-tag">멋진 남자 사진 · 김준규 본인</span>
+      </div>
+    </div>
+
+    <p class="finale-plea reveal">이 책은 멋진 남자가 되는 법을 가르치지 않는다.<br>다만 오늘, 끌을 한 번 더 대게 만들 뿐이다.</p>
+
+    <ul class="product-list">
+      <li><b>메인 전자책</b><span>『멋진 남자가 되는 법』 A4 31쪽</span></li>
+      <li><b>멋진 남자 사진</b><span>김준규 본인 소장판·증명사진·안경 8종·포토카드</span></li>
+      <li><b>2027 멋진 남자 달력</b><span>12개월 · 월별 명언</span></li>
+      <li><b>멋진 남자 배경사진</b><span>스마트폰 4종 + 데스크톱 2종</span></li>
+      <li><b>멋진 남자 노래</b><span>오리지널 MP3 + 가사집</span></li>
+      <li><b>체크리스트 · 임명장 · 자격증</b><span>4장 + 3장</span></li>
+      <li><b>명언 카드 30장</b><span>대리석 명언 · 라틴어×로니콜먼 30선 · 멋진 한마디 30선</span></li>
+      <li><b>멋짐 자가진단표</b><span>10문항 · 인쇄용</span></li>
+    </ul>
+
+    <a class="silver-link" id="jungyu-set-cta" href="#" role="button" aria-haspopup="dialog" aria-label="『멋진 남자가 되는 법』 보러가기 · 1,990원">
+      <span class="silver-link-name nw">『멋진 남자가 되는 법』</span>
+      <span class="silver-link-cta">1,990원 · 보러가기 <b class="arrow" aria-hidden="true">→</b></span>
+    </a>
+    <p class="donate-line reveal">총 27종 · <b>수익의 90% 기부</b></p>
+    <div class="ending-links">
+      <a class="share-link profile-link" href="https://ilovechiika.github.io/" target="_blank" rel="noopener noreferrer">개인프로필</a>
+      <span class="ending-sep" aria-hidden="true">·</span>
+      <button type="button" class="share-link" id="shareBtn">공유하기</button>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <p>COOL GOOD GUY · DE PULCHRO VIRO · MMXXVII</p>
+</footer>
+
+<!-- 『멋진 남자가 되는 법』 안내 모달 (config.js PRODUCT_URL 이 비어 있을 때만 사용) -->
+<div class="modal" id="setModal" hidden>
+  <div class="modal-backdrop" data-close="1"></div>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="setModalTitle">
+    <div class="modal-banner" aria-hidden="true"><img data-src="assets/img/book_cover.webp" width="794" height="1123" alt=""></div>
+    <p class="modal-eyebrow">COOL GOOD GUY · EXHIBIT</p>
+    <h3 class="modal-title nw" id="setModalTitle">『멋진 남자가 되는 법』</h3>
+    <p class="modal-price">1,990원</p>
+    <ul class="modal-list">
+      <li><b>메인 전자책</b><span>『멋진 남자가 되는 법』 A4 31쪽</span></li>
+      <li><b>멋진 남자 사진</b><span>소장판·증명사진·안경 8종·포토카드</span></li>
+      <li><b>2027 멋진 남자 달력</b><span>12개월 · 월별 명언</span></li>
+      <li><b>배경사진 · 노래</b><span>스마트폰 4종 + 데스크톱 2종 · 오리지널 MP3</span></li>
+      <li><b>부록</b><span>체크리스트 · 임명장 · 명언 카드 30 · 라틴어 30선 · 자가진단표</span></li>
+      <li><b>수익의 90% 기부</b><span>총 27종 풀세트</span></li>
+    </ul>
+    <p class="modal-note">스마트스토어 오픈 준비 중 — 잠시 후 연결됩니다</p>
+    <button type="button" class="silver-btn modal-close" data-close="1">닫기</button>
+  </div>
+</div>
+
+<script src="config.js"></script>
+<script src="js/cosmos.js"></script>
+<script src="js/fx.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
