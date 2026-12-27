@@ -39,6 +39,7 @@
   html.is-gate #story > :not(#opening){visibility:hidden}
   html.is-gate .scroll-arrow{visibility:hidden}
 </style>
+<link rel="preconnect" href="https://www.youtube.com" crossorigin>
 <link rel="preload" href="assets/fonts/coolserif-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/coolsans-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/cinzel-var.woff2" as="font" type="font/woff2" crossorigin>
@@ -352,6 +353,9 @@
 
 <footer class="site-footer">
   <p>쿨굿가이 · 멋진 남자가 되는 법 · 2027</p>
+  <div class="yt-hold" aria-hidden="true">
+    <div id="yt-player"></div>
+  </div>
 </footer>
 
 <!-- 『멋진 남자가 되는 법』 안내 모달 (config.js PRODUCT_URL 이 비어 있을 때만 사용) -->

@@ -267,6 +267,8 @@ html.is-gate .scroll-arrow{opacity:0}
 .site-footer{position:relative;z-index:12;padding:34px var(--pad) calc(40px + env(safe-area-inset-bottom));text-align:center;
   background:#050505;border-top:1px solid rgba(222,219,211,.12)}
 .site-footer p{margin:0;font-family:var(--display);font-size:9px;letter-spacing:.36em;color:#6f6c65}
+.yt-hold{position:relative;width:1px;height:1px;margin:0 auto;overflow:hidden;opacity:.001;pointer-events:none}
+#yt-player,#yt-player iframe{width:1px;height:1px;border:0;display:block}
 
 .toast{position:fixed;left:50%;bottom:calc(26px + env(safe-area-inset-bottom));transform:translate(-50%,16px);
   padding:10px 16px;border:1px solid rgba(236,233,226,.5);background:rgba(8,8,8,.92);color:#f1eee8;
