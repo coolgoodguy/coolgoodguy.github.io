@@ -5,7 +5,7 @@
    비어 있으면 클릭 시 구성 안내 모달이 열립니다.
    ========================================================= */
 window.COOLGOODGUY_CONFIG = {
-  PRODUCT_URL: '',
+  PRODUCT_URL: 'https://smartstore.naver.com/thestandardlab/products/13979389715',
   PRODUCT_NAME: '『멋진 남자가 되는 법』',
   PRODUCT_PRICE: '1,990원',
   SITE_URL: 'https://coolgoodguy.github.io/'
