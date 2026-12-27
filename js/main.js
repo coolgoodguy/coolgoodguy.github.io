@@ -1,5 +1,5 @@
 /* =========================================================
-   main.js — COOL GOOD GUY · 『멋진 남자가 되는 법』
+   main.js — 쿨굿가이 · 『멋진 남자가 되는 법』
    게이트 오픈 · 지연 로드 · 스크롤 패럴랙스 · reveal · 공유 · 모달 · 오디오 글루
    (기술 엔진: jungyuworld.github.io f16f087 구조 승계, 콘텐츠·연출 100% 신작)
    ========================================================= */
@@ -370,7 +370,7 @@
     };
     shareBtn.addEventListener('click', function () {
       if (navigator.share) {
-        navigator.share({ title: '멋진 남자가 되는 법 — COOL GOOD GUY', url: SITE_URL }).catch(function () {});
+        navigator.share({ title: '멋진 남자가 되는 법 — 쿨굿가이', url: SITE_URL }).catch(function () {});
         return;
       }
       if (navigator.clipboard && navigator.clipboard.writeText) {
